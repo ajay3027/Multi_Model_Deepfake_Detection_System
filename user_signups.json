@@ -1,0 +1,42 @@
+[
+  {
+    "user_id": 1,
+    "name": "Ajay Sharma",
+    "email": "nicklord749@gmail.com",
+    "phone": "8750609892",
+    "signup_time": "2026-04-24T17:26:44.016748",
+    "signup_date": "2026-04-24 17:26:44"
+  },
+  {
+    "user_id": 2,
+    "name": "Aditya",
+    "email": "ajay@gmail.com",
+    "phone": "999945459",
+    "signup_time": "2026-04-24T19:10:01.049239",
+    "signup_date": "2026-04-24 19:10:01"
+  },
+  {
+    "user_id": 3,
+    "name": "Test User",
+    "email": "test@example.com",
+    "phone": "12345678",
+    "password": "Password123",
+    "signup_time": "2026-05-02T10:59:25.002888"
+  },
+  {
+    "user_id": 4,
+    "name": "Rohan",
+    "email": "rohan@gmail.com",
+    "phone": "9999454545",
+    "password": "123456",
+    "signup_time": "2026-05-02T11:01:07.350077"
+  },
+  {
+    "user_id": 5,
+    "name": "Shivam",
+    "email": "shivam@gmail.com",
+    "phone": "8888888888888",
+    "password": "123456",
+    "signup_time": "2026-05-02T12:36:05.685578"
+  }
+]
